@@ -1,2 +1,0 @@
-- [Part 1/2](https://youtu.be/bcn-EaA7Tmk)
-- [Part 2/2](https://youtu.be/A9DZJ3sSpe8)
